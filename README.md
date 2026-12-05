@@ -1,9 +1,9 @@
-# LibraCore - Perpustakaan Digital Universitas Paramadina Universitas Paramadina
+# LibraCore - Perpustakaan Digital 
 
-Aplikasi Web Manajemen Perpustakaan Fullstack MERN (MongoDB, Express, React, Node.js) dengan desain presisi bertema Perpustakaan Digital Universitas Paramadina, Role-Based Access Control (RBAC: Admin & Anggota), serta Standar Error RFC 7807 (Problem Details for HTTP APIs).
+Aplikasi Web Manajemen Perpustakaan Fullstack MERN (MongoDB, Express, React, Node.js) dengan desain presisi bertema Perpustakaan Digital , Role-Based Access Control (RBAC: Admin & Anggota), serta Standar Error RFC 7807 (Problem Details for HTTP APIs).
 
 ## 🚀 Fitur Utama
-- **Tampilan Universitas Paramadina Digital Library**: Header biru khas, banner profil pengguna (Avatar `AD` / `Admin J3C118124`), statistik peminjaman, widget Kalender interaktif, & Riwayat Denda.
+- **Tampilan  Digital Library**: Header biru khas, banner profil pengguna (Avatar `AD` / `Admin J3C118124`), statistik peminjaman, widget Kalender interaktif, & Riwayat Denda.
 - **Otentikasi & Authorization (JWT & RBAC)**:
   - Role **Admin**: Memiliki akses penuh kelola katalog buku (Tambah, Edit, Hapus) dan memantau seluruh transaksi peminjaman anggota.
   - Role **Anggota**: Meminjam buku, mengembalikan buku, serta melihat riwayat peminjaman pribadi.
@@ -23,7 +23,7 @@ Konfigurasi `.env` (sudah tersedia default):
 ```env
 PORT=5000
 MONGODB_URI=mongodb://127.0.0.1:27017/libracore_db
-JWT_SECRET=rahasia_jwt_perpustakaan_2026_Universitas Paramadina_vokasi
+JWT_SECRET=rahasia_jwt_perpustakaan_2026__vokasi
 JWT_EXPIRES_IN=1d
 ```
 
